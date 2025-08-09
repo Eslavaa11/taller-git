@@ -7,12 +7,12 @@ const rl = readline.createInterface({
   output: process.stdout
 });
 
-// Número aleatorio entre 1 y 10
-const numeroSecreto = Math.floor(Math.random() * 10) + 1;
-let intentosRestantes = 3;
+// Número aleatorio entre 1 y 50
+const numeroSecreto = Math.floor(Math.random() * 50) + 1;
+let intentosRestantes = 5;
 
-console.log(" Adivina el número secreto entre 1 y 10");
-console.log("Tienes 3 intentos para adivinarlo.\n");
+console.log("Adivina el número secreto entre 1 y 50");
+console.log("Tienes 5 intentos para adivinarlo.\n");
 
 function preguntar() {
   if (intentosRestantes === 0) {
@@ -24,8 +24,8 @@ function preguntar() {
   rl.question(`Intentos restantes: ${intentosRestantes} → Ingresa tu número: `, (respuesta) => {
     const numeroJugador = parseInt(respuesta);
 
-    if (isNaN(numeroJugador) || numeroJugador < 1 || numeroJugador > 10) {
-      console.log("Ingresa un número válido entre 1 y 10.");
+    if (isNaN(numeroJugador) || numeroJugador < 1 || numeroJugador > 50) {
+      console.log("Ingresa un número válido entre 1 y 50.");
       preguntar();
       return;
     }
@@ -35,7 +35,7 @@ function preguntar() {
       rl.close();
     } else {
       const diferencia = Math.abs(numeroJugador - numeroSecreto);
-      if (diferencia === 1) {
+      if (diferencia <= 4) {
         console.log("Caliente");
       } else {
         console.log("Frío");
