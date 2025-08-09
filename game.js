@@ -28,9 +28,9 @@ function preguntar() {
     } else {
       const diferencia = Math.abs(numeroJugador - numeroSecreto);
       if (diferencia <= 10) {
-        console.log(":o Calientito pa");
+        console.log("Frio");
       } else {
-        console.log(":/ Como un  hielo");
+        console.log("Caliente");
       }
       preguntar();
     }
