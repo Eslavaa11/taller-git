@@ -8,10 +8,10 @@ const rl = readline.createInterface({
 });
 
 // Número aleatorio entre 1 y 50
-const numeroSecreto = Math.floor(Math.random() * 50) + 1;
+const numeroSecreto = Math.floor(Math.random() * 100) + 1;
 let intentosRestantes = 5;
 
-console.log("Adivina el número secreto entre 1 y 50");
+console.log("Adivina el número secreto entre 1 y 100");
 console.log("Tienes 5 intentos para adivinarlo.\n");
 
 function preguntar() {
@@ -36,9 +36,9 @@ function preguntar() {
     } else {
       const diferencia = Math.abs(numeroJugador - numeroSecreto);
       if (diferencia <= 4) {
-        console.log("Caliente");
+        console.log("Calienteeeeee amigo");
       } else {
-        console.log("Frío");
+        console.log("Frío amigo");
       }
       intentosRestantes--;
       preguntar();
