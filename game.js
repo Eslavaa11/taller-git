@@ -8,7 +8,7 @@ const rl = readline.createInterface({
 });
 
 // Número aleatorio entre 1 y 100
-const numeroSecreto = Math.floor(Math.random() * 10) + 1;
+const numeroSecreto = Math.floor(Math.random() * 50) + 1;
 
 console.log("¡¡Adivina el número secreto entre 1 y 10!!");
 
