@@ -8,9 +8,9 @@ const rl = readline.createInterface({
 });
 
 // Número aleatorio entre 1 y 100
-const numeroSecreto = Math.floor(Math.random() * 100) + 1;
+const numeroSecreto = Math.floor(Math.random() * 10) + 1;
 
-console.log("¡¡Adivina el número secreto entre 1 y 100!!");
+console.log("¡¡Adivina el número secreto entre 1 y 10!!");
 
 function preguntar() {
   rl.question("Ingresa tu número: ", (respuesta) => {
@@ -23,14 +23,14 @@ function preguntar() {
     }
 
     if (numeroJugador === numeroSecreto) {
-      console.log(":D ¡Correcto! Adivinaste el número.");
+      console.log(":D ¡Ganasteeee! Le atinaste!!!.");
       rl.close();
     } else {
       const diferencia = Math.abs(numeroJugador - numeroSecreto);
       if (diferencia <= 10) {
-        console.log(">:) Calienteee");
+        console.log(":o Calientito pa");
       } else {
-        console.log(":( Frío");
+        console.log(":/ Como un  hielo");
       }
       preguntar();
     }
